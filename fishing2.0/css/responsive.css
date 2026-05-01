@@ -1,0 +1,74 @@
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .nav-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .nav-menu {
+        justify-content: center;
+    }
+    
+    .hero {
+        padding: 40px 20px;
+    }
+    
+    .hero h1 {
+        font-size: 28px;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+    
+    .stat-card h3, .stat-number {
+        font-size: 28px;
+    }
+    
+    .report-item {
+        flex-direction: column;
+    }
+    
+    .data-table th, .data-table td {
+        padding: 8px;
+        font-size: 12px;
+    }
+    
+    .card {
+        padding: 15px;
+    }
+    
+    .auth-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        flex-wrap: wrap;
+    }
+    
+    .stats-container, .stats-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .report-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

@@ -1,0 +1,56 @@
+.hero {
+    background: linear-gradient(135deg, var(--primary-blue-dark), var(--primary-blue));
+    color: white;
+    text-align: center;
+    padding: 80px 0;
+    border-radius: 12px;
+    margin: 30px 0;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.stats-preview {
+    margin: 40px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--primary-green);
+    margin: 10px 0;
+}
+
+.features-section {
+    margin: 60px 0;
+}
+
+.feature-icon {
+    font-size: 48px;
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+}
+
+.cta-section {
+    background: var(--primary-green-light);
+    color: white;
+    text-align: center;
+    padding: 50px;
+    border-radius: 12px;
+    margin: 40px 0;
+}
+
+.cta-section h2 {
+    margin-bottom: 15px;
+}
